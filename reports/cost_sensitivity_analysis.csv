@@ -1,0 +1,5 @@
+Scenario,FP Cost,FN Cost,Selected Model,Optimal Threshold,Recall,Precision,Estimated Cost
+Low Cost Ratio,500,1000,Logistic Regression,0.37,0.6,0.6477272727272727,107000
+Moderate Cost Ratio,500,2500,Logistic Regression,0.36,0.6052631578947368,0.6388888888888888,220000
+High Cost Ratio,500,5000,Logistic Regression,0.11,0.8210526315789474,0.33476394849785407,325000
+Very High Cost Ratio,500,10000,Balanced Logistic Regression,0.3,0.9315789473684211,0.21454545454545454,454000

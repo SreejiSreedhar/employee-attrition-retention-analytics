@@ -1,0 +1,16 @@
+Metric,Result
+Dataset Records,1470
+Training Records,1176
+Testing Records,294
+Input Features,30
+Selected Model,Logistic Regression
+Decision Threshold,0.11
+Test Accuracy,0.7211
+Test Precision,0.3364
+Test Recall,0.766
+Test F1 Score,0.4675
+Test ROC AUC,0.8115
+Test Average Precision,0.5836
+Default Estimated Cost,160000
+Optimised Estimated Cost,90500
+Estimated Cost Difference,69500

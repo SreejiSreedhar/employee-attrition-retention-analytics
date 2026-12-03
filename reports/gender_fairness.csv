@@ -1,0 +1,3 @@
+Group,Sample Size,Actual Positive Cases,Actual Negative Cases,Actual Attrition Rate,Predicted Attrition Rate,True Positive Rate,False Positive Rate,Precision
+Female,116,16,100,0.13793103448275862,0.3448275862068966,0.6875,0.29,0.275
+Male,178,31,147,0.17415730337078653,0.37640449438202245,0.8064516129032258,0.2857142857142857,0.373134328358209

@@ -1,0 +1,4 @@
+Model,Optimised F1,Best Parameters
+Logistic Regression,0.5610112713477683,{'classifier__C': 1}
+Gradient Boosting,0.49557742463862525,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 2, 'classifier__min_samples_leaf': 5, 'classifier__n_estimators': 200}"
+Balanced Logistic Regression,0.4946968878282279,{'classifier__C': 0.01}

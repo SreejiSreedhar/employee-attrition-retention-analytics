@@ -57,7 +57,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The dashboard reads aggregate exported CSV reports; it does not load the model or score individual employees. The notebook dependencies are recorded separately in `requirements-notebook.txt`.
+The research dashboard reads aggregate exported CSV reports and does not load the original model or score individual employees. A separate fictional cohort demo trains logistic regression on 2,000 independently generated records with a fixed seed and reports aggregate scores for simulated cohorts of 200. Its synthetic holdout metrics are not evidence of real-world performance. Scenario changes are not causal estimates. No real employee inputs are requested. Run automated tests with `python -m unittest test_inference`. AI assistance was used for this extension. The notebook dependencies are recorded separately in `requirements-notebook.txt`.
 
 ## Reproduce the Analysis
 

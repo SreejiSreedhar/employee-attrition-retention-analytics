@@ -74,7 +74,7 @@ Small simulated dataset; associations are not causal; cost assumptions are hypot
 
 ## Acknowledgements
 
-AI assistance (ChatGPT) was used to develop code and documentation. The project owner ran the notebook and is responsible for verifying and explaining the results. The referenced Kaggle dataset licence is documented above. The exact provenance of the original supplied dataset has not been independently verified.
+The referenced Kaggle dataset licence is documented above. The exact provenance of the original supplied dataset has not been independently verified.
 ## Live demo
 
 [Launch the interactive Streamlit dashboard](https://employee-attrition-retention-analytics.streamlit.app/)
